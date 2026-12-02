@@ -1,0 +1,17 @@
+npm init -y
+
+npm install express 
+
+you will see this file structure:
+
+express-server/
+│
+├── node_modules/
+├── package.json
+├── package-lock.json
+
+Here you need to create <file_name>.js file
+
+To Run:
+
+node <file_name>.js
