@@ -1,0 +1,17 @@
+npm init -y   (creates package JSON)
+npm install express  (creates package-lock JSON & node modules)
+
+Create server.js & ap.js 
+
+express-server/
+│
+├── node_modules/
+├── package.json
+├── package-lock.json
+├── server.js
+└── app.js 
+
+To Run :
+
+node server.js 
+ap.js
