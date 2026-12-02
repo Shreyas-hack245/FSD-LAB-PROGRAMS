@@ -1,0 +1,8 @@
+npx create-react-app <folder_name>
+cd <folder_name>
+
+Write the Code inside app.js or if you need to create new <file>.js 
+which you can do inside -->> "<folder_name>→ src"
+
+To Run:
+npm start
