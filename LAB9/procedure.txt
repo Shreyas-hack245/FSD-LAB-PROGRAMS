@@ -14,4 +14,4 @@ express-server/
 To Run :
 
 node server.js 
-ap.js
+node ap.js
