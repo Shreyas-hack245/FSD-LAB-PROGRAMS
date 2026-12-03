@@ -1,33 +1,36 @@
-.display-box{
-    font-size:20px;
-    font-family:'Orbitron',sans-serif;
-    background-color: dcdbel;
-    border:solid black 0.5px;
-    border-radius:5px;
-    height: 60px;
-    width: 180px;
 
+body {
+    background-color: white;
 }
-input[type=button]{
-    font-family: 'Orbitron',sans-serif;
-    background-color: rgb(238, 214, 77);
-    color: #255bd0;
-    border: solid black 0.5px;
-    border-radius: 5px;
-    outline: none;
-    height: 60px;
-    width: 60px;
-    font-size: 20px;
-}
-.container{
-    width: 100%;
-    height: 100%;
-    align-items: center;
-    justify-content: center;
+
+.container {
     display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
 }
-.calculator{
-    background: rgb(12, 12, 12);
-    padding:20px;
-    border-radius: 10px;
+
+.Calculator {
+    background-color: black;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.display.box {
+    width: 250px;
+    height: 30px;
+    background-color: #aaa;
+    border: none;
+    border-radius: 5px;
+}
+
+input[type="button"] {
+    width: 88px;
+    height: 88px;
+    background-color: #eed64d;
+    color: #255bd0;
+    border: none;
+    border-radius: 7px;
+    font-size: 25px;
+    margin: 2px;
 }
